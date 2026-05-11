@@ -1,0 +1,12 @@
+Error,Count
+Database connection failed: timeout after 30s.,6
+Database connection failed: connection refused.,4
+File not found: '/uploads/avatar_01.png'.,1
+Permission denied: cannot write to /var/log/app.,1
+API Key expired.,1
+Uncaught exception in 'process_payment'.,1
+File not found: '/static/css/main.css'.,1
+Disk almost full: critical.,1
+Invalid password attempt for 'admin'.,1
+Out of memory error in worker #3.,1
+Failed to send email to 'user@example.com'.,1
